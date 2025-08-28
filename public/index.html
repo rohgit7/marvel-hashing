@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Password Auth</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>User Authentication</h2>
+<div class="full-container">
+  <div class="form-container">
+    <h3>Register</h3>
+    <input type="text" id="regUsername" placeholder="Username">
+    <input type="password" id="regPassword" placeholder="Password">
+    <button onclick="register()">Register</button>
+  </div>
+
+  <div class="form-container">
+    <h3>Login</h3>
+    <input type="text" id="loginUsername" placeholder="Username">
+    <input type="password" id="loginPassword" placeholder="Password">
+    <button onclick="login()">Login</button>
+  </div>
+</div>
+  <p id="message"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>

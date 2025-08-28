@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 50px;
+  background: #f4f4f9;
+}
+
+.form-container {
+  margin: 20px auto;
+  padding: 15px;
+  width: 250px;
+  background: white;
+  border-radius: 10px;              
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+input {
+  display: inline-block;
+  width: 90%;
+  margin: 10px auto;
+  padding: 8px;
+}
+
+button {
+  padding: 8px 15px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
