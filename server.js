@@ -9,7 +9,7 @@ const app = express();
 app.use(express.json());
 app.use(cors());
 
-mongoose.connect(process.env.MONGO_URL || "mongodb://mongo_container:27017/auth_demo")
+mongoose.connect(process.env.MONGO_URL || "mongodb://mongo:27017/auth_demo")
 .then(() => console.log("MongoDB connected"))
 .catch(err => console.error("MongoDB connection error:", err));
 
